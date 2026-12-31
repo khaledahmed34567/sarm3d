@@ -1,6 +1,10 @@
-# سرمد
+<p align="center">
+  <img src="poster.png" alt="سرمد: منصة كورسات عربية في هندسة البرمجيات والأمن السيبراني، من غير build ولا dependencies." width="100%">
+</p>
 
 <div dir="rtl">
+
+# سرمد
 
 منصة كورسات عربية في هندسة البرمجيات والأمن السيبراني، بتشتغل كتطبيق ويب (PWA) من غير أي build ولا dependencies.
 
@@ -22,6 +26,10 @@ python3 -m http.server 8080
 
 وبعدين افتح `http://localhost:8080`. لازم سيرفر مش فتح مباشر للملف، لأن `app.js` بيتحمّل كـ ES module.
 
+## الخطوط
+
+`style.css` بيقرأ `fonts/headings.otf` و `fonts/body.otf` و `fonts/articles.otf`. لو مجلد `fonts/` مش موجود، المتصفح بيرجع لخط النظام والشكل بيفضل مقروء.
+
 ## Firebase
 
 `app.js` بيبدأ بـ `firebaseConfig` لمشروع `saemad-8a204`. غيّره لو هتشغّل نسخة لوحدك. المصادقة بإيميل وباسورد أو بحساب جوجل، والبيانات في Firestore.
@@ -29,9 +37,5 @@ python3 -m http.server 8080
 ## تثبيت التطبيق
 
 الـ manifest والأيقونة متحطين inline كـ data URI جوه `index.html`، فالمشروع يفضل تلات ملفات ومع ذلك بيتثبت من المتصفح كتطبيق.
-
-## الخطوط
-
-`style.css` بيقرأ `fonts/headings.otf` و `fonts/body.otf` و `fonts/articles.otf`. لو مجلد `fonts/` مش موجود، المتصفح بيرجع لخط النظام والشكل بيفضل مقروء.
 
 </div>
